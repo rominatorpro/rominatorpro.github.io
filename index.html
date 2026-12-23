@@ -36,11 +36,12 @@
     <!-- ============ HEADER: logo + name in a box, tagline under it ============ -->
     <header class="marquee">
       <div class="marquee__box">
-        <img  src="images/rom_scan_2d_v2_slow.gif" 
+        <img src="images/rom_scan_2d_v2_slow.gif" 
              alt="ROMonkey logo" />
         <h1 class="marquee__name"><span class="marquee__rom">ROM</span><span class="marquee__monkey">inator Pro</span></h1>
       </div>
       <p class="marquee__tagline">ROMinator Pro - MAME Frontend<br></p>
+	  <p class="marquee__tagline">Discover your ROMs!<br></p>
     </header>
 
     <hr class="divider" />
@@ -83,95 +84,164 @@
                  <li class="step">Some text <a href="https://...">a link</a> more text</li> -->
             <ol class="steps">
 			
-			  <li class="step">[CORE ARCHITECTURE]</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Database-driven GUI</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Interchangeable database & config file between machines and operating systems</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Lazy loading: instantly opening of huge game lists</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Native Windows/macOS GUI code displaying 1000s of games fluently, even on old CPUs</li>
-            
-			
-			  <li class="step">[MAIN WINDOW]</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Layout: toolbar, folder tree, sortable machine list, software list and a details pane</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; List options</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Customizable columns</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Icons for machine properties</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Favorites, play counts and last played time</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Fonts choice</li>
-			  
-			  
-			  <li class="step">[FOLDER TREE BUILT-IN FOLDERS]</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; General: All Machines, Advanced Search results, Collections.</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Personal: Favorites, Recently Played, Played at least once, Custom Game Options.</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; ROM state: Available/Unavailable, a ROM Audit group (Complete, Present, Incomplete, Bad, Missing, Not scanned), Dumping Status, Requires CHD.</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Structure and status: Parents, Clones, Prototype, Mechanical/Non-mechanical, Driver Status, Save State.</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Hardware: CPU, Audio chip, Stereo, Samples, Free Play, BIOS (with recursive parent/clone membership), Screen Type, Screens, Orientation, Resolution, Refresh Rate, Controls, Joysticks (by way count/type), Players</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Metadata: Manufacturer, Year, Source File, Arcade Systems, Arcade cabinets by decade (70s, 80s, 90s, 2000s) and by game genre per decade</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Software: Use Software List and Software Lists.</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; INI Files.</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Folder actions: Audit, Pie Chart and Collection operations</li>
-			  
-			  
-			  <li class="step">[ADVANCED SEARCH]</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Machines and software</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Three syntaxes can be mixed freely: Plain words and quoted phrases, Natural-language keywords andSQL-like field expressions</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Text search inside info files: history:, mameinfo: and mameversion:</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Boolean flags</li>
-			  
-			  
-			  <li class="step">[ROM AUDITING]</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Quick Scan checks file names only. Scan ROMs verifies CRCs and sizes.</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; ZIP and loose-folder support</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Full lookup chain: clone → parent → BIOS, plus device ROMs and default-BIOS handling.</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; CHD checking</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Results are Complete, Present (not CRC-verified), Incomplete, Bad and Missing.</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Scan cache</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Scan targets: machines, software lists or both, with a per-software-list selection.</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Audit scopes: the selected machine, the selected software, a whole folder, or the whole software pane.</li>
-			  
-			  
-			  <li class="step">[DETAILS PANE TABS]</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Info: a full machine summary</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Files: ROMs, CHDs and Samples with audit state per file</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; History: history.xml and .dat content (history, mameinfo and similar)</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Images: artwork viewer</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Custom: a configurable tab with an image half and a text half, each choosable</li>
-			  
-			  
-			  <li class="step">[SOFTWARE BROWSER]</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Details pane: Info, Files, History, Images (Snapshots, Titles, Covers, Manuals) and Custom.</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Running software: it works out which machines can run the list: “Run on which machine?”</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Collections and ROM Audit for software items</li>
-			  
-			  
-			  <li class="step">[LAUNCHING GAMES]</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Game Options can be set globally (Default Game Options) or per machine (Game Options)</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; A global extra-args setting and a “Custom Game Options” folder.</li>
-			  
-			  
-			  <li class="step">[METADATA IMPORT]</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Reads .ini category files from a configured folder and .dat and history.xml files from another.</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; These power the genre folders, Game Genre and Machine Type columns, History tab, and history:/mameinfo: searches.</li>
-			  
-			  
-			  <li class="step">[SETTINGS AND UI CUSTOMIZATION]</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Settings dialog</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Interface Options</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Themes</li>
-			  <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Context menus: right-click on machines, folders and software items.</li>
+				<li class="step">MAME data import and database</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Reads the machine list and software lists from the MAME executable into a local database</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Import / refresh on demand, with a progress window</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Reads category .ini files and history/info .dat and .xml files, which can be reloaded</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Database Maintenance window with counts and buttons to delete stored personal data</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Can detect folders from the MAME configuration</li>
+
+				<br>
 				
-              <li class="step">Folder list with advanced built-in folder filters and INI file support:</li>
-              <li class="step"><a href="https://www.arcade-history.com/index.php?page=download">Machine Type.ini</a></li>
-              <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://nplayers.arcadebelgium.be/">Multiplayer.ini</a></li> 
-              <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.progettosnaps.net/series/">series.ini</a></li> 
-              <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.progettosnaps.net/catver/">catlist.ini</a></li> 
-              <li class="step">Gaming History's <a href="https://www.arcade-history.com/index.php?page=download">history.xml</a> support</li>
-              <li class="step">DAT file support:</li> 
-              <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.progettosnaps.net/command/">command.dat</a></li>       
-              <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.progettosnaps.net/gameinit/">gameinit.dat</a></li> 
-              <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://mashinfo.github.io/mameinfo/">mameinfo.dat</a></li> 
-              <li class="step">&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.progettosnaps.net/messinfo/">messinfo.dat</a></li> 
-              <li class="step">Snapshots support for machines and software lists: <a href="https://www.progettosnaps.net/snapshots/">snapshots</a></li>
-              <li class="step">Cabinet images support: <a href="https://www.progettosnaps.net/cabinets/">cabinets</a></li>
+				<li class="step">Game list and main window</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Sortable list with customizable columns</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Parent/clone grouping, with options to show clones and always expand parents</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Text search</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Folder list, software pane, details pane, toolbar and status bar can be shown or hidden</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Full screen mode and detachable or hideable detail tabs</li>
+
+				<br>
+
+				<li class="step">Folder tree filters</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; All, Available, Unavailable, Favorites, Recently Played and Played folders</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; ROM audit, driver status and dumping status folders</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Parents, clones, BIOS, devices, prototypes, CHD and mechanical machines</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Arcade folders by system, decade, genre and manufacturer, plus joystick-type folders</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Folder right-click menu: random game, audit, pie chart and bar chart</li>
+
+				<br>
+
+				<li class="step">Launching games</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Play from the toolbar, menu, Enter key or right-click menu</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Default and per-game MAME options</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Named launch profiles per machine, laid over the normal options</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Extra MAME command-line arguments</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Favorites, play counts and Add to Collection</li>
+
+				<br>
+
+				<li class="step">MAME game options editor</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Info and audit pages for the selected game</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Video: display, advanced, screen, OpenGL/BGFX, GLSL shaders and vector settings</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Sound and input settings, including controller mapping</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Snapshot, miscellaneous and Lua settings</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Changed values are highlighted and option inheritance is explained</li>
+				
+				<br>
+
+				<li class="step">ROM, CHD and sample auditing</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Full scan that verifies CRCs, or quick scan by file name</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Optional automatic scan at startup when ROM folders changed</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Audit one machine, a folder or software items</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; States: complete, present but unverified, incomplete, bad CRC/size and missing</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Separate software list and samples audit windows</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Supports loose files and ZIP files (not 7z)</li>
+	
+				<br>
+
+				<li class="step">Advanced Search</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Mix plain words, natural-language keywords and field expressions</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; AND, OR, NOT, IN, LIKE and BETWEEN, plus date ranges such as &quot;early 90s&quot;</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Filters on hardware, controls, genre, status, media, play history and more</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Separate syntax for software list items</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Built-in examples, syntax help and query history</li>
+
+				<br>
+				
+				<li class="step">Collections</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; User-defined collections, filled by drag and drop or from search results</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Smart collections that update from a saved query and can be converted to regular ones</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Rename, delete and add one collection to another</li>
+
+				<br>
+				
+				<li class="step">Details tabs for a machine</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Info, Files, History (with text search), Images and a configurable Custom tab</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Controls: drawn control panel layout</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Audio/Video: drawn screens and speakers</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Chips: illustrated CPUs and sound chips</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Devices: illustrated slots, ports and media</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; DIP-switches: interactive switch view with reset</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Shows snapshots and other artwork, including from ZIP files; PDF files can be opened</li>
+
+				<br>
+				
+				<li class="step">Software Browser</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Browse software lists and their items in a separate window</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Filters by year, publisher, supported status and CHD requirement</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Favorites, collections, smart collections and audits</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Choose which machine runs an item</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Illustrated detail tabs for media, circuit board, compatibility, family and history</li>
+
+				<br>
+				
+				<li class="step">Charts and statistics</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Machine charts by decade, manufacturer, chip, screen, ROM audit and play history</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Software list charts for size, publisher, media type, support and audit</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Pie and bar charts for any folder</li>
+
+				<br>
+				
+				<li class="step">Play history and Hall Of Fame</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Records start time and duration of each game, shown as a timeline or per game</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Ranked Hall Of Fame lists for the 70s, 80s, 90s and 2000s, reordered by drag and drop</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Fullscreen animated Hall Of Fame show with selectable styles and themes</li>
+
+				<br>
+
+				<li class="step">Duplicate and Similar Game Finder</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Finds duplicates by identical ROM CRCs or by same title</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Finds games similar to a chosen one</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Results can be played, shown in the list or saved as a collection</li>
+
+				<br>
+				
+				<li class="step">MAME Resources Explorer</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Shows how complete the artwork folders are for machines and software</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Checks coverage of DAT files and History.xml</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Detail windows list the entries per resource</li>
+
+				<br>
+				
+				<li class="step">Attract Mode</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Fullscreen &quot;Big Picture&quot; view with a wheel list and large artwork</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Keyboard, mouse and controller control: categories, letter jump, random game, favorites</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; CPU version with several CRT filter styles</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; GPU (OpenGL) version with 21 built-in shader presets, 77 libretro CRT shaders or no shader</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; GPU effects: bloom, phosphor persistence, flicker and rolling bar</li>
+
+
+				<br>
+				
+				<li class="step">Game controller / arcade stick support</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Scroll lists and start games with a gamepad or stick</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Button mapping with input monitor and per-device profiles</li>
+
+				<br>
+				
+				<li class="step">Afterburner Benchmark</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Measures emulation speed of chosen machines across several MAME versions</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Geometric, arithmetic and harmonic means, baseline comparison, trends, gains and drops</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Line charts and CSV export</li>
+
+				<br>
+				
+				<li class="step">Spectrum Analyzer</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; LED / VFD / LCD spectrum of the computer's sound, or a demo signal for use with windowed MAME game play</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; 49 themes with adjustable colors, peak hold, fall-off and bar decay</li>
+
+				<br>
+				
+				<li class="step">Interface customization</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Fonts, icons, themes and button colors</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Visible tabs and custom tab layouts</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Joystick colors and styles, artwork and scrolling speed</li>
+
+				<br>
+				
+				<li class="step">Personal data</li>
+				<li class="step">&nbsp;&nbsp;&nbsp;&nbsp;&ast; Export and import personal data as a JSON file</li>
+		
             </ol>
             <!-- /EDIT: FEATURE STEPS -->
           </div>
@@ -187,24 +257,35 @@
 
             <!-- EDIT: DOWNLOAD LINK
                  Put the real download address in href="..." below. -->
-            <a class="cta" href="" target="_blank" rel="noopener">&#9660; ROMinator Pro v1.5 for Windows 8 or newer (x64)</a>
-			<p class="panel__text">Windows: copy the executable to any folder you want and double click.</p>
+            <a class="cta" href="" target="_blank" rel="noopener">&#9660; ROMinator Pro v1.7 for Windows 8 or newer (x64)</a>
+			<p class="panel__text">Microsoft Windows: copy the executable to any folder you want and double click.</p>
             
 			<br>
 			
-            <a class="cta" href="" target="_blank" rel="noopener">&#9660; ROMinator Pro v1.5 for macOS Sequoia or newer (Apple Silicon)</a>
-			<p class="panel__text">macOS: I don't have an Apple Developer Program license. This means you must code sign the App yourself. 
+            <a class="cta" href="" target="_blank" rel="noopener">&#9660; ROMinator Pro v1.7 for macOS Sequoia or newer (Apple Silicon)</a>
+			<p class="panel__text">Apple macOS: I don't have an Apple Developer Program license. This means you must code sign the App yourself. 
 			After code signing, copy the App to any folder you want (or copy it to Applications) and double click.</p>
 			<p class="panel__text">Open a Terminal:</p>
 			<p class="panel__text">xattr -cr /path/to/ROMinatorPro.app</p>
 			<p class="panel__text">codesign --force --deep --sign - /path/to/ROMinatorPro.app</p>
             <!-- /EDIT: DOWNLOAD LINK -->
 
+			<hr>
+			<p class="panel__text">&check; Installation of machine type and game genre, used extensively by ROMinator Pro (recommened to install!)</p>
+			<p class="panel__text">1. Download <a href="https://www.arcade-history.com/index.php?page=download">Machine Type.ini</a> and <a href="https://www.progettosnaps.net/catver/">catlist.ini</a>.</p>
+			<p class="panel__text">2. Copy the INI files to a folder of your choice and choose "Category .ini folder" in "Options" -> "Settings".</p>
+			<p class="panel__text">3. Click "File" -> "Reload Category / Info Files".</p>
+			
 		    <hr>
-			<p class="panel__text">How to update ROMinator?</p>
-			<br>
-			<p class="panel__text">1. Overwrite the executable</p>
+			<p class="panel__text">&check; How to update ROMinator?</p>
+			<p class="panel__text">1. Overwrite the ROMinator executable (macOS users need to code sign the App)</p>
 			<p class="panel__text">2. Click "File" -> "Import / Refresh MAME Data" to get the latest database updates.</p>
+			
+			<hr>
+			<p class="panel__text">&check; How to update MAME?</p>
+			<p class="panel__text">1. Overwrite your MAME executable</p>
+			<p class="panel__text">2. Click "File" -> "Import / Refresh MAME Data" to update your MAME database.</p>
+			
           </div>		
 
         </div>
@@ -256,9 +337,37 @@
             <div class="history">
 			
 			  <div class="history__version">
+                <h3 class="history__title">v1.8</h3>
+                <ul class="history__list">
+                  <li>Machines Window: added "Family" and "Play history" TabPages</li>
+				  <li>Software Browser: added "Media", "Cartridge/PCB", "ROM Layout", "Dump quality", "Family", "Also on", "Runs on" and "Play history" TabPages</li>		
+                  <li>Bug fixes and code optimizations for the v1.7 release</li>
+                </ul>
+				<br>
+              </div>
+			  
+			  <div class="history__version">
+                <h3 class="history__title">v1.7</h3>
+                <ul class="history__list">
+                  <li>Personal data JSON import/export</li>
+				  <li>"Afterburner Benchmark"</li>
+				  <li>"Spectrum Analyzer"</li>
+				  <li>"Hall Of Fame"</li>			
+                  <li>Bug fixes and code optimizations for the v1.6 release</li>
+                </ul>
+				<br>
+              </div>
+			  
+			  <div class="history__version">
                 <h3 class="history__title">v1.6</h3>
                 <ul class="history__list">
                   <li>"Duplicate and Similar Game Finder"</li>
+				  <li>Machines Window: "Controls" TabPage</li>
+				  <li>Machines Window: "DIP-switches" TabPage</li>
+				  <li>Machines Window: "Chips" TabPage</li>
+				  <li>Machines Window: "Devices" TabPage</li>
+				  <li>Detachable TabPages for multi-monitor support</li>
+				  <li>Per-game launch profiles</li>
                   <li>Bug fixes and code optimizations for the v1.5 release</li>
                 </ul>
 				<br>

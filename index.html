@@ -76,6 +76,147 @@
         <div class="panel__inner">
           <div class="panel__screen">
             <h2 class="panel__title">Features</h2>
+			
+			<table>
+			<thead><tr><th>Tabpage and what it shows</th><th>Machines</th><th>Software Lists</th></tr></thead>
+			<tbody>
+			<tr>
+			  <td><strong>Info</strong><br>General data about the selected item, such as name, year and manufacturer or publisher. For software it also covers support status, machines and clones.</td>
+			  <td class="y">yes</td>
+			  <td class="y">yes</td>
+			</tr>
+			<tr>
+			  <td><strong>Files</strong><br>The ROM and CHD files of the item, colored by their state (good, missing, bad, no dump). Software items have no samples.</td>
+			  <td class="y">yes</td>
+			  <td class="y">yes</td>
+			</tr>
+			<tr>
+			  <td><strong>Controls</strong><br>A drawing of the machine’s controls.</td>
+			  <td class="y">yes</td>
+			  <td class="n">no</td>
+			</tr>
+			<tr>
+			  <td><strong>Audio/Video</strong><br>A drawing of the machine’s audio and video hardware.</td>
+			  <td class="y">yes</td>
+			  <td class="n">no</td>
+			</tr>
+			<tr>
+			  <td><strong>DIP-switches</strong><br>The DIP-switch settings of the machine, with a button to restore factory settings.</td>
+			  <td class="y">yes</td>
+			  <td class="n">no</td>
+			</tr>
+			<tr>
+			  <td><strong>Chips</strong><br>A drawing of the machine’s chips, such as processors and sound chips, with their clock speeds.</td>
+			  <td class="y">yes</td>
+			  <td class="n">no</td>
+			</tr>
+			<tr>
+			  <td><strong>Components</strong><br>The machine’s devices, slots, ports and media devices.</td>
+			  <td class="y">yes</td>
+			  <td class="n">no</td>
+			</tr>
+			<tr>
+			  <td><strong>History</strong><br>History and information texts. Software items use history.xml only.</td>
+			  <td class="y">yes</td>
+			  <td class="y">yes</td>
+			</tr>
+			<tr>
+			  <td><strong>Images</strong><br>Artwork. For software: snapshots, titles, covers and manuals.</td>
+			  <td class="y">yes</td>
+			  <td class="y">yes</td>
+			</tr>
+			<tr>
+			  <td><strong>PCB Layout</strong><br>The machine’s ROM chips drawn on a board, by grid position or ROM region, optionally with audit state.</td>
+			  <td class="y">yes</td>
+			  <td class="n">no</td>
+			</tr>
+			<tr>
+			  <td><strong>Media</strong><br>The parts, media and compatibility data of a software item.</td>
+			  <td class="n">no</td>
+			  <td class="y">yes</td>
+			</tr>
+			<tr>
+			  <td><strong>Cartridge / PCB</strong><br>The hardware or board data of a software item.</td>
+			  <td class="n">no</td>
+			  <td class="y">yes</td>
+			</tr>
+			<tr>
+			  <td><strong>ROM layout</strong><br>The ROM regions of a software item and their sizes.</td>
+			  <td class="n">no</td>
+			  <td class="y">yes</td>
+			</tr>
+			<tr>
+			  <td><strong>Dump quality</strong><br>Which ROMs and CHDs are good dumps, bad dumps or not dumped.</td>
+			  <td class="y">yes</td>
+			  <td class="y">yes</td>
+			</tr>
+			<tr>
+			  <td><strong>Family</strong><br>The parent and its clones as a tree, with driver or support status.</td>
+			  <td class="y">yes</td>
+			  <td class="y">yes</td>
+			</tr>
+			<tr>
+			  <td><strong>Same Hardware</strong><br>Other machines that use the same MAME driver source file.</td>
+			  <td class="y">yes</td>
+			  <td class="n">no</td>
+			</tr>
+			<tr>
+			  <td><strong>Same manufacturer</strong><br>Other machines of the same manufacturer, in order of year.</td>
+			  <td class="y">yes</td>
+			  <td class="n">no</td>
+			</tr>
+			<tr>
+			  <td><strong>Timeline</strong><br>Releases year by year. For a machine: everything from its manufacturer, plus other makers’ games of that year with the same main CPU. For software: everything from its publisher, plus other publishers’ titles of that year in the same software list.</td>
+			  <td class="y">yes</td>
+			  <td class="y">yes</td>
+			</tr>
+			<tr>
+			  <td><strong>ROM Differences</strong><br>How the ROM files of a clone differ from its parent, or what each clone changes.</td>
+			  <td class="y">yes</td>
+			  <td class="y">yes</td>
+			</tr>
+			<tr>
+			  <td><strong>What I Need</strong><br>Which required files you have and which are missing or bad.</td>
+			  <td class="y">yes</td>
+			  <td class="y">yes</td>
+			</tr>
+			<tr>
+			  <td><strong>Also on</strong><br>The same title elsewhere. For a machine: its home computer and console versions in the software lists. For software: the same title in other software lists.</td>
+			  <td class="y">yes</td>
+			  <td class="y">yes</td>
+			</tr>
+			<tr>
+			  <td><strong>Arcade original</strong><br>The arcade machines with the same title as the software item.</td>
+			  <td class="n">no</td>
+			  <td class="y">yes</td>
+			</tr>
+			<tr>
+			  <td><strong>Same publisher</strong><br>All items of the same publisher in all software lists, per list in order of year.</td>
+			  <td class="n">no</td>
+			  <td class="y">yes</td>
+			</tr>
+			<tr>
+			  <td><strong>Runs on</strong><br>The machines that use this item’s software list.</td>
+			  <td class="n">no</td>
+			  <td class="y">yes</td>
+			</tr>
+			<tr>
+			  <td><strong>Play history</strong><br>Your sessions started from ROMinator Pro.</td>
+			  <td class="y">yes</td>
+			  <td class="y">yes</td>
+			</tr>
+			<tr>
+			  <td><strong>My Notes</strong><br>Your own notes, rating, ownership and condition: of the PCB for a machine, of the original for a software item.</td>
+			  <td class="y">yes</td>
+			  <td class="y">yes</td>
+			</tr>
+			<tr>
+			  <td><strong>Custom</strong><br>An image with a text below it, both chosen in Interface Options.</td>
+			  <td class="y">yes</td>
+			  <td class="y">yes</td>
+			</tr>
+			</tbody>
+			</table>
 
             <!-- EDIT: FEATURE STEPS
                  One <li class="step"> per line. They animate in one at a
@@ -257,12 +398,12 @@
 
             <!-- EDIT: DOWNLOAD LINK
                  Put the real download address in href="..." below. -->
-            <a class="cta" href="" target="_blank" rel="noopener">&#9660; ROMinator Pro v1.7 for Windows 8 or newer (x64)</a>
+            <a class="cta" href="" target="_blank" rel="noopener">&#9660; ROMinator Pro v1.9 for Windows 8 or newer (x64)</a>
 			<p class="panel__text">Microsoft Windows: copy the executable to any folder you want and double click.</p>
             
 			<br>
 			
-            <a class="cta" href="" target="_blank" rel="noopener">&#9660; ROMinator Pro v1.7 for macOS Sequoia or newer (Apple Silicon)</a>
+            <a class="cta" href="" target="_blank" rel="noopener">&#9660; ROMinator Pro v1.9 for macOS Sonoma or newer (Apple Silicon)</a>
 			<p class="panel__text">Apple macOS: I don't have an Apple Developer Program license. This means you must code sign the App yourself. 
 			After code signing, copy the App to any folder you want (or copy it to Applications) and double click.</p>
 			<p class="panel__text">Open a Terminal:</p>
@@ -271,7 +412,7 @@
             <!-- /EDIT: DOWNLOAD LINK -->
 
 			<hr>
-			<p class="panel__text">&check; Installation of machine type and game genre, used extensively by ROMinator Pro (recommened to install!)</p>
+			<p class="panel__text">&check; Installation of machine type and game genre, used extensively by ROMinator Pro (recommended to install!)</p>
 			<p class="panel__text">1. Download <a href="https://www.arcade-history.com/index.php?page=download">Machine Type.ini</a> and <a href="https://www.progettosnaps.net/catver/">catlist.ini</a>.</p>
 			<p class="panel__text">2. Copy the INI files to a folder of your choice and choose "Category .ini folder" in "Options" -> "Settings".</p>
 			<p class="panel__text">3. Click "File" -> "Reload Category / Info Files".</p>
@@ -297,11 +438,24 @@
           <div class="panel__screen">
             <h2 class="panel__title">Manual</h2>
             <p class="panel__text">ROMinator Pro's complete beginner's manual.</p>
+			<p class="panel__text">(the manual is always a bit leaping behind the latest features but will be updated after some time)</p>
 
             <!-- EDIT: MANUAL LINK
                  Put the real manual address in href="..." below. -->
             <a class="cta" href="#REPLACE-WITH-MANUAL-URL">&#9654; Read the manual</a>
             <!-- /EDIT: MANUAL LINK -->
+			
+			<hr>
+			
+			<p class="panel__text">Full Arcade Machine example: Golden Axe (set 6, US) (8751 317-123A)</p>
+			<br>
+			
+			<p class="panel__text">Info TabPage: general machine information</p>
+			<img src="manual/arcademachine_info.png" alt="arcademachine_info">
+			
+			<p class="panel__text">Files TabPage: ROM files and audit state</p>
+			<img src="manual/arcademachine_files.png" alt="arcademachine_files">
+			
           </div>
         </div>
       </section>
@@ -337,10 +491,24 @@
             <div class="history">
 			
 			  <div class="history__version">
+                <h3 class="history__title">v1.9</h3>
+                <ul class="history__list">
+                  <li>Machines Window: added "Timeline", "PCB Layout", "Same Hardware", "Same Manufacturer", "ROM Differences", "What I Need", "My Notes", "Dump quality" and "Also on" TabPages</li>			  
+				  <li>Software Browser: added "What I Need", "Timeline", "ROM Differences", "Arcade original", "Same publisher" and "My Notes" TabPages</li>	
+				  <li>"Timeline Race Video"</li>
+				  <li>Machines Window and Software Browser: cycle through TabPages with mouse wheel</li>						  
+                  <li>Bug fixes and code optimizations for the v1.8 release</li>
+                </ul>
+				<br>
+              </div>
+			  
+			  <div class="history__version">
                 <h3 class="history__title">v1.8</h3>
                 <ul class="history__list">
-                  <li>Machines Window: added "Family" and "Play history" TabPages</li>
-				  <li>Software Browser: added "Media", "Cartridge/PCB", "ROM Layout", "Dump quality", "Family", "Also on", "Runs on" and "Play history" TabPages</li>		
+                  <li>Machines Window: added "Family" and "Play history" TabPages</li>			  
+				  <li>Software Browser: added "Media", "Cartridge/PCB", "ROM Layout", "Dump quality", "Family", "Also on", "Runs on" and "Play history" TabPages</li>	
+				  <li>TabPages legends where applicable</li>
+				  <li>Machines Window and Software Browser: "Image Gallery"</li>						  
                   <li>Bug fixes and code optimizations for the v1.7 release</li>
                 </ul>
 				<br>

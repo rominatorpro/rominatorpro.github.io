@@ -11,6 +11,8 @@
   --yellow: #ffe14d;      /* main text */
   --cyan: #29d3ff;        /* secondary text */
   --red: #ff3b3b;         /* footer warning */
+  --yes: #3ddc68;         /* "yes" in the Features table */
+  --no: #ff3b3b;          /* "no" in the Features table */
   --font: "Press Start 2P", "Courier New", monospace;
 }
 
@@ -454,4 +456,18 @@ hr {
     animation: none !important;
     transition: none !important;
   }
+}
+
+table{width:100%;border-collapse:collapse; border: 1px solid #000;}
+th,td{border:1px solid var(--line);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:var(--head);position:sticky;top:0}
+th+th,td+td{text-align:center;width:6.5em}
+.y{color:var(--yes)}
+.n{color:var(--no)}
+
+/* Table text: same font size, line height and weight as .step */
+th,td{font-size:11px;line-height:1.7}
+th,td strong{font-weight:normal}
+@media (max-width: 640px) {
+  th,td{font-size:10px}
 }
